@@ -1,0 +1,12 @@
+# Laragon and temporary files
+.antigravity/
+.gemini/
+/tmp/
+*.log
+.DS_Store
+Thumbs.db
+
+# Database fix scripts
+db_fix_auto.php
+fix_payment_day.php
+migrate_loans.php
